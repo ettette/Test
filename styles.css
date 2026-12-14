@@ -1108,3 +1108,31 @@ h1, h2, h3 { letter-spacing: -0.018em; }
 .service-card:nth-child(even) h3 {
   color: var(--teal);
 }
+
+/* ---------- Activities timeline (blog.html) ---------- */
+.timeline { list-style: none; margin: 0; padding: 0 0 0 28px; position: relative; }
+.timeline::before { content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 3px; background: var(--line); border-radius: 2px; }
+.timeline-item { position: relative; margin-bottom: 44px; }
+.timeline-item:last-child { margin-bottom: 0; }
+.timeline-item::before { content: ""; position: absolute; left: -31px; top: 4px; width: 17px; height: 17px; border-radius: 50%; background: var(--burgundy); border: 3px solid #fff; box-shadow: 0 0 0 2px var(--burgundy); }
+.timeline-item:nth-child(even)::before { background: var(--teal); box-shadow: 0 0 0 2px var(--teal); }
+.timeline-date { font-size: .74rem; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; color: var(--teal); margin-bottom: 10px; }
+.timeline-card { background: var(--cream); border-radius: 14px; padding: 28px; }
+.timeline-card h3 { font-size: 1.35rem; color: var(--burgundy); margin-bottom: 6px; }
+.timeline-card p { color: var(--muted); line-height: 1.75; }
+.timeline-card a { color: var(--teal); font-weight: 900; }
+.timeline-tag { font-size: .8rem; font-weight: 800; color: var(--ink) !important; }
+.timeline-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 18px; }
+.timeline-gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; }
+.timeline-gallery img:first-child { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; height: 100%; }
+.cream .blog-sidebar { background: #fff; }
+@media (max-width: 700px) {
+  .timeline-gallery { grid-template-columns: repeat(2, 1fr); }
+  .timeline-gallery img:first-child { grid-row: auto; aspect-ratio: 4 / 3; }
+}
+
+/* ---------- Partner team (about.html) ---------- */
+.partner-heading p:not(.eyebrow) { color: var(--muted); max-width: 680px; }
+.partner-heading a { color: var(--teal); font-weight: 900; }
+.member-count { margin-top: 48px; text-align: center; color: var(--muted); font-weight: 800; }
+.member-count strong { color: var(--burgundy); font-size: 1.4rem; }
